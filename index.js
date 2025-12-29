@@ -126,21 +126,21 @@ $('.btn').click(function(){
     let btnId = $(btnClicked).attr('id');
 
 if(btnId === 'blue'){
-    playAudio = new Audio('sounds/blue.mp3');
+    playAudio = new Audio('blue.mp3');
     playAudio.play();
 
 }else if(btnId === 'green'){
- playAudio = new Audio('sounds/green.mp3');
+ playAudio = new Audio('green.mp3');
     playAudio.play();
 
 
 }else if(btnId === 'red'){
- playAudio = new Audio('sounds/red.mp3');
+ playAudio = new Audio('red.mp3');
     playAudio.play();
 
 
 }else if(btnId === 'yellow'){
- playAudio = new Audio('sounds/yellow.mp3');
+ playAudio = new Audio('yellow.mp3');
     playAudio.play();
 
 
@@ -179,7 +179,7 @@ function doArraysMatch(randomSequencee, randomButtonClickedSequence){
             textTitle.css('color','red');
                textTitle.text("Game Over! Press any key to restart.");
 
-               playAudio = new Audio('sounds/wrong.mp3');
+               playAudio = new Audio('wrong.mp3');
                playAudio.play();
             return false;
 
